@@ -14,19 +14,7 @@ My projects explore data engineering, cloud architecture, analytics, NLP, knowle
 
 ---
 
-## 🧰 Skills
-
-| Area | Tools |
-|---|---|
-| Data Analysis | SQL, R, Python, pandas, multiple regression |
-| Data Engineering | AWS, Terraform, CI/CD, MongoDB, SQL, Docker, OpenAI Batch API, Google Geocoding API |
-| Business Intelligence | Power BI, Tableau, Amazon QuickSight |
-| ML & AI | Predictive modelling, LLM prompting, RAG, NLP, knowledge graphs |
-| Apps & Environments | Streamlit, Google Colab, RStudio |
-
----
-
-## ⭐ Projects
+## ⭐ Featured Projects
 
 | # | Project | What it shows | Tools | Status | Current state | Next milestone |
 |---|---|---|---|---|---|---|
@@ -37,6 +25,18 @@ My projects explore data engineering, cloud architecture, analytics, NLP, knowle
 | 5 | [What Really Shapes a Tennis Match? An ATP Analytics Pipeline in MongoDB](https://github.com/mcharur1/matchpoint-atp-mongodb) | MongoDB ELT pipeline, nested schema design, aggregation pipelines ($lookup, $out), weather API enrichment | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) | 🔒 Private | Complete | — |
 | 6 | [When Does Zurich’s Traffic Peak? A Multivariate Analysis of 2024 Road Volume for Urban Delivery Planning](https://github.com/mcharur1/zurich-traffic-delivery-planning) | Multi-source data prep (traffic counts, OpenStreetMap, MeteoSwiss weather, holidays), spatial mapping, peak-hour and weather analysis, multiple regression | ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) ![RStudio](https://img.shields.io/badge/RStudio-75AADB?style=flat-square&logo=rstudioide&logoColor=white) ![ggplot2](https://img.shields.io/badge/ggplot2-276DC3?style=flat-square) ![sf](https://img.shields.io/badge/sf-276DC3?style=flat-square) | 🔒 Private | Complete | — |
 | 7 | [Which Lifestyle Habits Predict Obesity? Six Models Compared in R](https://github.com/mcharur1/obesity-lifestyle-ml-r) | Linear, GAM, logistic, Poisson, SVM (3 kernels) and neural network compared on 2,111 survey records, with cross-validated tuning and threshold selection. Group project (3 people) | ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) ![caret](https://img.shields.io/badge/caret-276DC3?style=flat-square) ![Poisson](https://img.shields.io/badge/Poisson-Regression-E34F26?style=flat-square) ![SVM](https://img.shields.io/badge/SVM-3_kernels-8E44AD?style=flat-square) | 🔒 Private | Complete | — |
+---
+
+## 🧰 Technical Skills
+
+| Area | Tools |
+|---|---|
+| Data Engineering | Python, SQL, ETL/ELT, Data Pipelines, Data Warehousing, Data Lakes, Lakehouse Architecture, Apache Spark, PySpark, Apache Kafka, Apache Hop |
+| Cloud & DevOps | AWS, Microsoft Azure, Databricks, Docker, Terraform, Git, GitHub Actions, CI/CD, REST APIs |
+| AI & Machine Learning | PyTorch, Hugging Face Transformers, BERT, NLP, LLMs, RAG, LangGraph, Prompt Engineering, Model Evaluation |
+| Databases & Storage | PostgreSQL, MySQL, MongoDB, Amazon Redshift, Parquet, JSON |
+| Analytics & Visualization | Power BI, Tableau, Amazon QuickSight, Streamlit, R, Advanced Excel |
+
 ---
 
 ## 📫 Contact
