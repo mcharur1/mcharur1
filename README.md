@@ -2,10 +2,13 @@
 
 # Hi, I'm Margarita 👋
 
-**Data Analysis · Data Engineering · Business Intelligence**
-with applied Machine Learning and AI
+**Data Engineer | Business Intelligence | Applied Machine Learning & AI**
 
-MSc Applied Data Science & AI, HSLU · Research Assistant, University of Lucerne · Former Business Intelligence Engineer, Amazon
+MSc Applied Data Science & AI at HSLU. Former Amazon Business Intelligence Engineer with experience building data models, automated pipelines, BI solutions, and machine learning workflows.
+
+My projects explore data engineering, cloud architecture, analytics, NLP, knowledge graphs, and LLM-based information extraction.
+
+**Areas of interest**: Data Engineering · Analytics Engineering · Business Intelligence · Machine Learning · NLP & LLM Applications
 
 </div>
 
